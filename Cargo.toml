@@ -1,0 +1,3 @@
+[workspace]
+members = ["aoclib", "aoc-2026"]
+resolver = "3"
